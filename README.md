@@ -1,5 +1,7 @@
 # pywax
 
+[![circus](https://build.brkn.lol/badge/pywax.svg)](https://build.brkn.lol/badge/pywax)
+
 Python library and CLI for managing Netgear WAX access points via their local HTTPS management API.
 
 ## Installation
